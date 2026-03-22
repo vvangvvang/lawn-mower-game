@@ -1,6 +1,0 @@
-@echo off
-cd /d "%~dp0"
-echo 合并文件...
-python -c "open('game.py','w',encoding='utf-8').write(open('game_core.py',encoding='utf-8').read()+open('game_rest.py',encoding='utf-8').read())"
-echo 启动游戏...
-python game.py
